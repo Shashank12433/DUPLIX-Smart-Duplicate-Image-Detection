@@ -9,7 +9,7 @@ An end-to-end Machine Learning and Image Analysis web application that identifie
 
 *Different Pixels. Same Picture.*
 
-🔗 **Live Demo:**https://duplix-smart-duplicate-image-detection-2u3dszmwmwmgzmuyj3sxgt.streamlit.app/
+🔗 **Live Demo:** https://duplix-smart-duplicate-image-detection-2u3dszmwmwmgzmuyj3sxgt.streamlit.app/
 
 ---
 
