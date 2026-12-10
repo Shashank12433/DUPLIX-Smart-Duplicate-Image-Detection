@@ -1,0 +1,45 @@
+{
+  "knn": {
+    "accuracy": 0.9565217391304348,
+    "precision": 0.8529411764705882,
+    "recall": 0.8055555555555556,
+    "f1": 0.8285714285714286,
+    "balanced_accuracy": 0.8923611111111112,
+    "confusion": [
+      [
+        235,
+        5
+      ],
+      [
+        7,
+        29
+      ]
+    ]
+  },
+  "system": {
+    "accuracy": 0.9601449275362319,
+    "precision": 0.8571428571428571,
+    "recall": 0.8333333333333334,
+    "f1": 0.8450704225352113,
+    "balanced_accuracy": 0.90625,
+    "confusion": [
+      [
+        235,
+        5
+      ],
+      [
+        6,
+        30
+      ]
+    ]
+  },
+  "validation_f1": 0.9399298573052599,
+  "params": {
+    "knn__metric": "cosine",
+    "knn__n_neighbors": 11,
+    "knn__weights": "uniform"
+  },
+  "training_pairs": 4005,
+  "test_pairs": 276,
+  "sklearn": "1.8.0"
+}

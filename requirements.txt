@@ -1,0 +1,11 @@
+numpy==2.3.5
+pandas==2.2.3
+Pillow==12.3.0
+scikit-learn==1.8.0
+joblib==1.5.3
+scipy==1.17.0
+opencv-python-headless==4.13.0.92
+streamlit>=1.40,<2
+notebook>=7,<8
+
+altair>=5,<7

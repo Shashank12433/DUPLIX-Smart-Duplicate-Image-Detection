@@ -1,0 +1,277 @@
+Image_A,Image_B,Actual,Expected_prediction
+brick_copy.png,brick_cropped.jpg,Duplicate,Near duplicate
+brick_copy.png,brick_original.png,Duplicate,Exact duplicate
+brick_copy.png,brick_resized.jpg,Duplicate,Near duplicate
+brick_copy.png,clock_copy.png,Different,Different
+brick_copy.png,clock_cropped.jpg,Different,Different
+brick_copy.png,clock_original.png,Different,Different
+brick_copy.png,clock_resized.jpg,Different,Different
+brick_copy.png,grass_bright.jpg,Different,Different
+brick_copy.png,grass_compressed.jpg,Different,Different
+brick_copy.png,grass_cropped.jpg,Different,Different
+brick_copy.png,grass_original.png,Different,Different
+brick_copy.png,gravel_bright.jpg,Different,Different
+brick_copy.png,gravel_copy.png,Different,Different
+brick_copy.png,gravel_original.png,Different,Different
+brick_copy.png,gravel_rotated.jpg,Different,Different
+brick_copy.png,retina_bright.jpg,Different,Different
+brick_copy.png,retina_copy.png,Different,Different
+brick_copy.png,retina_original.png,Different,Different
+brick_copy.png,retina_rotated.jpg,Different,Different
+brick_copy.png,text_bright.jpg,Different,Different
+brick_copy.png,text_compressed.jpg,Different,Different
+brick_copy.png,text_cropped.jpg,Different,Different
+brick_copy.png,text_original.png,Different,Different
+brick_cropped.jpg,brick_original.png,Duplicate,Near duplicate
+brick_cropped.jpg,brick_resized.jpg,Duplicate,Near duplicate
+brick_cropped.jpg,clock_copy.png,Different,Different
+brick_cropped.jpg,clock_cropped.jpg,Different,Different
+brick_cropped.jpg,clock_original.png,Different,Different
+brick_cropped.jpg,clock_resized.jpg,Different,Different
+brick_cropped.jpg,grass_bright.jpg,Different,Different
+brick_cropped.jpg,grass_compressed.jpg,Different,Different
+brick_cropped.jpg,grass_cropped.jpg,Different,Different
+brick_cropped.jpg,grass_original.png,Different,Different
+brick_cropped.jpg,gravel_bright.jpg,Different,Different
+brick_cropped.jpg,gravel_copy.png,Different,Different
+brick_cropped.jpg,gravel_original.png,Different,Different
+brick_cropped.jpg,gravel_rotated.jpg,Different,Different
+brick_cropped.jpg,retina_bright.jpg,Different,Different
+brick_cropped.jpg,retina_copy.png,Different,Different
+brick_cropped.jpg,retina_original.png,Different,Different
+brick_cropped.jpg,retina_rotated.jpg,Different,Different
+brick_cropped.jpg,text_bright.jpg,Different,Different
+brick_cropped.jpg,text_compressed.jpg,Different,Different
+brick_cropped.jpg,text_cropped.jpg,Different,Different
+brick_cropped.jpg,text_original.png,Different,Different
+brick_original.png,brick_resized.jpg,Duplicate,Near duplicate
+brick_original.png,clock_copy.png,Different,Different
+brick_original.png,clock_cropped.jpg,Different,Different
+brick_original.png,clock_original.png,Different,Different
+brick_original.png,clock_resized.jpg,Different,Different
+brick_original.png,grass_bright.jpg,Different,Different
+brick_original.png,grass_compressed.jpg,Different,Different
+brick_original.png,grass_cropped.jpg,Different,Different
+brick_original.png,grass_original.png,Different,Different
+brick_original.png,gravel_bright.jpg,Different,Different
+brick_original.png,gravel_copy.png,Different,Different
+brick_original.png,gravel_original.png,Different,Different
+brick_original.png,gravel_rotated.jpg,Different,Different
+brick_original.png,retina_bright.jpg,Different,Different
+brick_original.png,retina_copy.png,Different,Different
+brick_original.png,retina_original.png,Different,Different
+brick_original.png,retina_rotated.jpg,Different,Different
+brick_original.png,text_bright.jpg,Different,Different
+brick_original.png,text_compressed.jpg,Different,Different
+brick_original.png,text_cropped.jpg,Different,Different
+brick_original.png,text_original.png,Different,Different
+brick_resized.jpg,clock_copy.png,Different,Different
+brick_resized.jpg,clock_cropped.jpg,Different,Different
+brick_resized.jpg,clock_original.png,Different,Different
+brick_resized.jpg,clock_resized.jpg,Different,Different
+brick_resized.jpg,grass_bright.jpg,Different,Different
+brick_resized.jpg,grass_compressed.jpg,Different,Different
+brick_resized.jpg,grass_cropped.jpg,Different,Different
+brick_resized.jpg,grass_original.png,Different,Different
+brick_resized.jpg,gravel_bright.jpg,Different,Different
+brick_resized.jpg,gravel_copy.png,Different,Different
+brick_resized.jpg,gravel_original.png,Different,Different
+brick_resized.jpg,gravel_rotated.jpg,Different,Different
+brick_resized.jpg,retina_bright.jpg,Different,Different
+brick_resized.jpg,retina_copy.png,Different,Different
+brick_resized.jpg,retina_original.png,Different,Different
+brick_resized.jpg,retina_rotated.jpg,Different,Different
+brick_resized.jpg,text_bright.jpg,Different,Different
+brick_resized.jpg,text_compressed.jpg,Different,Different
+brick_resized.jpg,text_cropped.jpg,Different,Different
+brick_resized.jpg,text_original.png,Different,Different
+clock_copy.png,clock_cropped.jpg,Duplicate,Near duplicate
+clock_copy.png,clock_original.png,Duplicate,Exact duplicate
+clock_copy.png,clock_resized.jpg,Duplicate,Near duplicate
+clock_copy.png,grass_bright.jpg,Different,Different
+clock_copy.png,grass_compressed.jpg,Different,Different
+clock_copy.png,grass_cropped.jpg,Different,Different
+clock_copy.png,grass_original.png,Different,Different
+clock_copy.png,gravel_bright.jpg,Different,Different
+clock_copy.png,gravel_copy.png,Different,Different
+clock_copy.png,gravel_original.png,Different,Different
+clock_copy.png,gravel_rotated.jpg,Different,Different
+clock_copy.png,retina_bright.jpg,Different,Different
+clock_copy.png,retina_copy.png,Different,Different
+clock_copy.png,retina_original.png,Different,Different
+clock_copy.png,retina_rotated.jpg,Different,Different
+clock_copy.png,text_bright.jpg,Different,Different
+clock_copy.png,text_compressed.jpg,Different,Different
+clock_copy.png,text_cropped.jpg,Different,Different
+clock_copy.png,text_original.png,Different,Different
+clock_cropped.jpg,clock_original.png,Duplicate,Near duplicate
+clock_cropped.jpg,clock_resized.jpg,Duplicate,Near duplicate
+clock_cropped.jpg,grass_bright.jpg,Different,Different
+clock_cropped.jpg,grass_compressed.jpg,Different,Different
+clock_cropped.jpg,grass_cropped.jpg,Different,Different
+clock_cropped.jpg,grass_original.png,Different,Different
+clock_cropped.jpg,gravel_bright.jpg,Different,Different
+clock_cropped.jpg,gravel_copy.png,Different,Different
+clock_cropped.jpg,gravel_original.png,Different,Different
+clock_cropped.jpg,gravel_rotated.jpg,Different,Different
+clock_cropped.jpg,retina_bright.jpg,Different,Different
+clock_cropped.jpg,retina_copy.png,Different,Different
+clock_cropped.jpg,retina_original.png,Different,Different
+clock_cropped.jpg,retina_rotated.jpg,Different,Different
+clock_cropped.jpg,text_bright.jpg,Different,Different
+clock_cropped.jpg,text_compressed.jpg,Different,Different
+clock_cropped.jpg,text_cropped.jpg,Different,Different
+clock_cropped.jpg,text_original.png,Different,Different
+clock_original.png,clock_resized.jpg,Duplicate,Near duplicate
+clock_original.png,grass_bright.jpg,Different,Different
+clock_original.png,grass_compressed.jpg,Different,Different
+clock_original.png,grass_cropped.jpg,Different,Different
+clock_original.png,grass_original.png,Different,Different
+clock_original.png,gravel_bright.jpg,Different,Different
+clock_original.png,gravel_copy.png,Different,Different
+clock_original.png,gravel_original.png,Different,Different
+clock_original.png,gravel_rotated.jpg,Different,Different
+clock_original.png,retina_bright.jpg,Different,Different
+clock_original.png,retina_copy.png,Different,Different
+clock_original.png,retina_original.png,Different,Different
+clock_original.png,retina_rotated.jpg,Different,Different
+clock_original.png,text_bright.jpg,Different,Different
+clock_original.png,text_compressed.jpg,Different,Different
+clock_original.png,text_cropped.jpg,Different,Different
+clock_original.png,text_original.png,Different,Different
+clock_resized.jpg,grass_bright.jpg,Different,Different
+clock_resized.jpg,grass_compressed.jpg,Different,Different
+clock_resized.jpg,grass_cropped.jpg,Different,Different
+clock_resized.jpg,grass_original.png,Different,Different
+clock_resized.jpg,gravel_bright.jpg,Different,Different
+clock_resized.jpg,gravel_copy.png,Different,Different
+clock_resized.jpg,gravel_original.png,Different,Different
+clock_resized.jpg,gravel_rotated.jpg,Different,Different
+clock_resized.jpg,retina_bright.jpg,Different,Different
+clock_resized.jpg,retina_copy.png,Different,Different
+clock_resized.jpg,retina_original.png,Different,Different
+clock_resized.jpg,retina_rotated.jpg,Different,Different
+clock_resized.jpg,text_bright.jpg,Different,Different
+clock_resized.jpg,text_compressed.jpg,Different,Different
+clock_resized.jpg,text_cropped.jpg,Different,Different
+clock_resized.jpg,text_original.png,Different,Different
+grass_bright.jpg,grass_compressed.jpg,Duplicate,Near duplicate
+grass_bright.jpg,grass_cropped.jpg,Duplicate,Near duplicate
+grass_bright.jpg,grass_original.png,Duplicate,Near duplicate
+grass_bright.jpg,gravel_bright.jpg,Different,Different
+grass_bright.jpg,gravel_copy.png,Different,Different
+grass_bright.jpg,gravel_original.png,Different,Different
+grass_bright.jpg,gravel_rotated.jpg,Different,Different
+grass_bright.jpg,retina_bright.jpg,Different,Different
+grass_bright.jpg,retina_copy.png,Different,Different
+grass_bright.jpg,retina_original.png,Different,Different
+grass_bright.jpg,retina_rotated.jpg,Different,Different
+grass_bright.jpg,text_bright.jpg,Different,Different
+grass_bright.jpg,text_compressed.jpg,Different,Different
+grass_bright.jpg,text_cropped.jpg,Different,Different
+grass_bright.jpg,text_original.png,Different,Different
+grass_compressed.jpg,grass_cropped.jpg,Duplicate,Near duplicate
+grass_compressed.jpg,grass_original.png,Duplicate,Near duplicate
+grass_compressed.jpg,gravel_bright.jpg,Different,Different
+grass_compressed.jpg,gravel_copy.png,Different,Different
+grass_compressed.jpg,gravel_original.png,Different,Different
+grass_compressed.jpg,gravel_rotated.jpg,Different,Different
+grass_compressed.jpg,retina_bright.jpg,Different,Different
+grass_compressed.jpg,retina_copy.png,Different,Different
+grass_compressed.jpg,retina_original.png,Different,Different
+grass_compressed.jpg,retina_rotated.jpg,Different,Different
+grass_compressed.jpg,text_bright.jpg,Different,Different
+grass_compressed.jpg,text_compressed.jpg,Different,Different
+grass_compressed.jpg,text_cropped.jpg,Different,Different
+grass_compressed.jpg,text_original.png,Different,Different
+grass_cropped.jpg,grass_original.png,Duplicate,Near duplicate
+grass_cropped.jpg,gravel_bright.jpg,Different,Different
+grass_cropped.jpg,gravel_copy.png,Different,Different
+grass_cropped.jpg,gravel_original.png,Different,Different
+grass_cropped.jpg,gravel_rotated.jpg,Different,Different
+grass_cropped.jpg,retina_bright.jpg,Different,Different
+grass_cropped.jpg,retina_copy.png,Different,Different
+grass_cropped.jpg,retina_original.png,Different,Different
+grass_cropped.jpg,retina_rotated.jpg,Different,Different
+grass_cropped.jpg,text_bright.jpg,Different,Different
+grass_cropped.jpg,text_compressed.jpg,Different,Different
+grass_cropped.jpg,text_cropped.jpg,Different,Different
+grass_cropped.jpg,text_original.png,Different,Different
+grass_original.png,gravel_bright.jpg,Different,Different
+grass_original.png,gravel_copy.png,Different,Different
+grass_original.png,gravel_original.png,Different,Different
+grass_original.png,gravel_rotated.jpg,Different,Different
+grass_original.png,retina_bright.jpg,Different,Different
+grass_original.png,retina_copy.png,Different,Different
+grass_original.png,retina_original.png,Different,Different
+grass_original.png,retina_rotated.jpg,Different,Different
+grass_original.png,text_bright.jpg,Different,Different
+grass_original.png,text_compressed.jpg,Different,Different
+grass_original.png,text_cropped.jpg,Different,Different
+grass_original.png,text_original.png,Different,Different
+gravel_bright.jpg,gravel_copy.png,Duplicate,Near duplicate
+gravel_bright.jpg,gravel_original.png,Duplicate,Near duplicate
+gravel_bright.jpg,gravel_rotated.jpg,Duplicate,Near duplicate
+gravel_bright.jpg,retina_bright.jpg,Different,Different
+gravel_bright.jpg,retina_copy.png,Different,Different
+gravel_bright.jpg,retina_original.png,Different,Different
+gravel_bright.jpg,retina_rotated.jpg,Different,Different
+gravel_bright.jpg,text_bright.jpg,Different,Different
+gravel_bright.jpg,text_compressed.jpg,Different,Different
+gravel_bright.jpg,text_cropped.jpg,Different,Different
+gravel_bright.jpg,text_original.png,Different,Different
+gravel_copy.png,gravel_original.png,Duplicate,Exact duplicate
+gravel_copy.png,gravel_rotated.jpg,Duplicate,Near duplicate
+gravel_copy.png,retina_bright.jpg,Different,Different
+gravel_copy.png,retina_copy.png,Different,Different
+gravel_copy.png,retina_original.png,Different,Different
+gravel_copy.png,retina_rotated.jpg,Different,Different
+gravel_copy.png,text_bright.jpg,Different,Different
+gravel_copy.png,text_compressed.jpg,Different,Different
+gravel_copy.png,text_cropped.jpg,Different,Different
+gravel_copy.png,text_original.png,Different,Different
+gravel_original.png,gravel_rotated.jpg,Duplicate,Near duplicate
+gravel_original.png,retina_bright.jpg,Different,Different
+gravel_original.png,retina_copy.png,Different,Different
+gravel_original.png,retina_original.png,Different,Different
+gravel_original.png,retina_rotated.jpg,Different,Different
+gravel_original.png,text_bright.jpg,Different,Different
+gravel_original.png,text_compressed.jpg,Different,Different
+gravel_original.png,text_cropped.jpg,Different,Different
+gravel_original.png,text_original.png,Different,Different
+gravel_rotated.jpg,retina_bright.jpg,Different,Different
+gravel_rotated.jpg,retina_copy.png,Different,Different
+gravel_rotated.jpg,retina_original.png,Different,Different
+gravel_rotated.jpg,retina_rotated.jpg,Different,Different
+gravel_rotated.jpg,text_bright.jpg,Different,Different
+gravel_rotated.jpg,text_compressed.jpg,Different,Different
+gravel_rotated.jpg,text_cropped.jpg,Different,Different
+gravel_rotated.jpg,text_original.png,Different,Different
+retina_bright.jpg,retina_copy.png,Duplicate,Near duplicate
+retina_bright.jpg,retina_original.png,Duplicate,Near duplicate
+retina_bright.jpg,retina_rotated.jpg,Duplicate,Near duplicate
+retina_bright.jpg,text_bright.jpg,Different,Different
+retina_bright.jpg,text_compressed.jpg,Different,Different
+retina_bright.jpg,text_cropped.jpg,Different,Different
+retina_bright.jpg,text_original.png,Different,Different
+retina_copy.png,retina_original.png,Duplicate,Exact duplicate
+retina_copy.png,retina_rotated.jpg,Duplicate,Near duplicate
+retina_copy.png,text_bright.jpg,Different,Different
+retina_copy.png,text_compressed.jpg,Different,Different
+retina_copy.png,text_cropped.jpg,Different,Different
+retina_copy.png,text_original.png,Different,Different
+retina_original.png,retina_rotated.jpg,Duplicate,Near duplicate
+retina_original.png,text_bright.jpg,Different,Different
+retina_original.png,text_compressed.jpg,Different,Different
+retina_original.png,text_cropped.jpg,Different,Different
+retina_original.png,text_original.png,Different,Different
+retina_rotated.jpg,text_bright.jpg,Different,Different
+retina_rotated.jpg,text_compressed.jpg,Different,Different
+retina_rotated.jpg,text_cropped.jpg,Different,Different
+retina_rotated.jpg,text_original.png,Different,Different
+text_bright.jpg,text_compressed.jpg,Duplicate,Near duplicate
+text_bright.jpg,text_cropped.jpg,Duplicate,Near duplicate
+text_bright.jpg,text_original.png,Duplicate,Near duplicate
+text_compressed.jpg,text_cropped.jpg,Duplicate,Near duplicate
+text_compressed.jpg,text_original.png,Duplicate,Near duplicate
+text_cropped.jpg,text_original.png,Duplicate,Near duplicate
